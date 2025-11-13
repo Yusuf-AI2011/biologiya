@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Биология: Железы, Органоиды и Скелет</title>
+
+    <style>
+        /* ========================================= */
+        /* CSS USLUBLARI */
+        /* ========================================= */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #e9eef7;
+            padding: 20px;
+            color: #333;
+            font-size: 18px; 
+        }
+
+        h1 {
+            text-align: center;
+            color: #004a8f;
+            margin-bottom: 30px;
+            padding-top: 20px;
+            font-size: 2.2em; 
+        }
+
+        #biology-table {
+            width: 95%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* Jadval sarlavhalari */
+        #biology-table th {
+            background-color: #007bff;
+            color: white;
+            padding: 18px 25px;
+            text-align: center;
+            border-bottom: 3px solid #0056b3;
+            font-size: 1.3em; 
+        }
+        /* Jadval yacheykalari */
+        #biology-table td {
+            padding: 15px 25px;
+            border: 1px solid #e0e0e0;
+            text-align: left;
+            vertical-align: top;
+            line-height: 1.5; 
+        }
+        #biology-table tbody tr:nth-child(even) {
+            background-color: #f7f9fc;
+        }
+        #biology-table tbody tr:hover {
+            background-color: #cce5ff;
+            cursor: default;
+            transition: background-color 0.3s ease;
+        }
+        
+        hr {
+            border: 0;
+            height: 1px;
+            background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 74, 143, 0.7), rgba(0, 0, 0, 0));
+            margin: 40px auto;
+            width: 80%;
+        }
+        
+        /* Rasm uslubi: O'lcham 98% (eng katta) va !important bilan */
+        .skeleton-container {
+            text-align: center; 
+            margin-top: 30px;
+            margin-bottom: 40px; 
+        }
+        .skeleton-container img {
+            max-width: 98% !important; /* Majburiy eng katta o'lcham */
+            width: auto; 
+            height: auto; 
+            border: 5px solid #007bff; 
+            border-radius: 10px; 
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+        }
+        .skeleton-container img:hover {
+            transform: scale(1.005);
+        }
+        /* ========================================= */
+        /* CSS USLUBLARI TUGADI             */
+        /* ========================================= */
+    </style>
+</head>
+<body>
+
+    <h1>Основные железы человеческого организма</h1>
+    <table id="biology-table">
+        <thead><tr><th>Железы</th><th>Строение</th><th>Функция</th></tr></thead>
+        <tbody>
+            <tr><td>Гипофиз</td><td>Состоит из передней (аденогипофиз) и задней (нейрогипофиз) долей.</td><td>Регулирует рост, метаболизм и функцию других эндокринных желез.</td></tr>
+            <tr><td>Щитовидная железа</td><td>Состоит из двух долей, соединенных перешейком, содержит фолликулы.</td><td>Вырабатывает гормоны (тироксин, трийодтиронин), регулирующие обмен веществ.</td></tr>
+            <tr><td>Поджелудочная железа</td><td>Имеет экзокринную (пищеварение) и эндокринную (островки Лангерганса) части.</td><td>Секретирует инсулин и глюкагон для регуляции уровня сахара в крови.</td></tr>
+            <tr><td>Надпочечники</td><td>Состоят из коркового (кора) и мозгового (медулла) слоев.</td><td>Вырабатывают адреналин, норадреналин и кортикостероиды.</td></tr>
+            <tr><td>Паращитовидные железы</td><td>Обычно четыре небольших железы, расположенные на задней поверхности щитовидной железы.</td><td>Вырабатывают паратгормон (ПТГ), регулирующий уровень кальция и фосфора в крови.</td></tr>
+            <tr><td>Эпифиз (Шишковидное тело)</td><td>Небольшой орган в центре мозга.</td><td>Вырабатывает мелатонин, регулирующий циркадные ритмы.</td></tr>
+            <tr><td>Тимус (Вилочковая железа)</td><td>Расположен в грудной полости, активен до полового созревания, затем атрофируется.</td><td>Орган иммунной системы. Место созревания Т-лимфоцитов. Вырабатывает тимозины.</td></tr>
+            <tr><td>Половые железы (Гонады)</td><td>Яичники и Семенники.</td><td>Вырабатывают половые гормоны (эстрогены, прогестерон, тестостерон) и половые клетки.</td></tr>
+        </tbody>
+    </table>
+
+    <hr>
+
+    <h1>Основные органоиды клетки</h1>
+    <table id="biology-table">
+        <thead><tr><th>Органоиды</th><th>Строение</th><th>Функция</th></tr></thead>
+        <tbody>
+            <tr><td>Митохондрии</td><td>Две мембраны (внешняя гладкая, внутренняя складчатая - кристы), содержат собственную ДНК.</td><td>"Энергетические станции" клетки. Осуществляют клеточное дыхание и синтез АТФ.</td></tr>
+            <tr><td>Ядро</td><td>Окружено двойной мембраной (ядерная оболочка), содержит хроматин (ДНК) и ядрышко.</td><td>Хранение и передача наследственной информации. Регуляция жизнедеятельности клетки.</td></tr>
+            <tr><td>Эндоплазматическая сеть (ЭПС)</td><td>Система каналов и полостей, образованных мембранами. Бывает шероховатая и гладкая.</td><td>Синтез белков (шероховатая), липидов и детоксикация (гладкая). Транспорт веществ.</td></tr>
+            <tr><td>Рибосомы</td><td>Немембранные структуры, состоят из двух субъединиц (большой и малой).</td><td>Синтез белка (трансляция) по матрице иРНК.</td></tr>
+            <tr><td>Аппарат Гольджи</td><td>Стопка уплощенных мембранных мешочков (цистерн) и везикул.</td><td>Модификация, сортировка и упаковка белков и липидов для секреции.</td></tr>
+            <tr><td>Лизосомы</td><td>Одномембранные пузырьки, содержащие гидролитические ферменты.</td><td>Расщепление (переваривание) пищи, старых органоидов и чужеродных частиц.</td></tr>
+            <tr><td>Клеточный центр</td><td>Немембранная структура, состоящая из двух центриолей (цилиндров из микротрубочек).</td><td>Участие в клеточном делении (формирование веретена деления).</td></tr>
+        </tbody>
+    </table>
+
+    <hr>
+    
+    <h1>Скелет человека</h1>
+
+    <div class="skeleton-container">
+        <img 
+            src="/image/Human_skeleton_front_ru.png" 
+            alt="Диаграмма скелета человека с основными костями" 
+        >
+    </div>
+
+</body>
+</html>
